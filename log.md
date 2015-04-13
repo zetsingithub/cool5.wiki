@@ -12,3 +12,5 @@ This module provides functions to log information in different levels.
 #### log.debug(fstr, data)
 
 #### log.config(config)
+
+#### log.test()
