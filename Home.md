@@ -6,8 +6,8 @@ When you start an new Cool5 instance, it works like below:
 2. parse command line arguments
 3. load user config file
 4. combine all the information above together to generate the final config
-5. create an new TCP socket and listen to accept client
-6. when new client arrival, peek an new connection from preconnection pool which connect to the back end socks5 proxy server
+5. create an new TCP socket and waiting for connection
+6. when new connection arrival, peek an connection which connect to the back end socks5 proxy server from preconnection pool
 7. forward all the data from client to back end socks5 server and  vice versa. (for UDP proxy, there are some extra works to do)
 
 ### Modules Overview
