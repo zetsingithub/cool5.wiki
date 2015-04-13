@@ -1,7 +1,7 @@
 ### Intro
 This module provides some useful functions to load configuration from file and command line arguments.
 
-### Three levels of Configuration
+### Three levels of configuration
 
 This module load configuration from three places and combined them together to generate the final configuration internally.
 
