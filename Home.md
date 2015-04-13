@@ -1,6 +1,6 @@
 ### How does it works on concept level
 
-When you start an new Cool5 instance, it works likes below:
+When you start an new Cool5 instance, it works like below:
 
 1. load base config file
 2. parse command line arguments
